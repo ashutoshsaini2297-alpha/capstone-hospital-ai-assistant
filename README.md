@@ -1,23 +1,22 @@
-# Capstone Hospital Ai Assistant
+# Capstone: Hospital Operations Information Assistant
 
-**Course:** Prompt Engineering, AI & ML | MBA Healthcare, Chitkara Business School | Day 6
+**Course:** Prompt Engineering, AI & ML | MBA Healthcare, Chitkara Business School | Day 6  
 **Author:** Ashutosh Saini
 
 ## Objective
-Hospital AI assistant prototype with privacy guardrails and an evaluation scorecard.
+Demonstrate a small retrieval-grounded assistant for non-clinical hospital administration questions using synthetic policy documents.
 
-## Project status
-Starter repository prepared for the course portfolio. Complete the experiment, add genuine evidence and update this README before presenting it as finished.
+## Run
+```bash
+python demo.py
+```
+Ask about outpatient registration hours or new appointment documents. Type `exit` to stop. The assistant retrieves from the local synthetic policy pack and should abstain when it lacks support.
 
-## Suggested contents
-- `README.md` — project overview and reproducibility notes.
-- `prompts/` or `src/` — prompts or implementation.
-- `data/` — synthetic or public data only.
-- `results/` — actual outputs and evaluation evidence.
-- `limitations.md` — known limitations and safety considerations.
+## Contents
+- `demo.py`: transparent keyword retrieval demonstration using Python standard library.
+- `knowledge_base/`: two fictional administrative policies.
+- `system_design.md`: scope, architecture, evaluation and safety.
+- `test_set.csv`: answerable, unanswerable, prohibited and ambiguous test cases.
 
-## Safety and integrity
-Use fictional or public data only. Do not upload patient identifiers, API keys or confidential hospital documents. Clearly distinguish prototype behaviour from validated results.
-
-## AI use
-Disclose the AI tools used and independently verify important outputs. Write the personal reflection after completing the work.
+## Limitations
+This is a simple teaching prototype, not production RAG, not connected to hospital systems and not clinically validated. Keyword overlap is not semantic understanding. Never use it for diagnosis, triage, treatment or patient-specific decisions.
