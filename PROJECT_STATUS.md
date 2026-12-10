@@ -1,8 +1,7 @@
-# Status
+# Project status
 
-Prepared as a starter on 2026-12-10.
+**Stage:** Local synthetic-policy demonstration prepared; execution verification pending.
 
-Project: capstone-hospital-ai-assistant
-Course segment: Day 6
+Completed: system design, two synthetic policy documents, keyword-retrieval demo and test set.
 
-Do not describe this repository as fully tested or deployed until the corresponding work has actually been completed.
+Pending: run the demo and test cases, document actual results, improve retrieval/abstention and review usability. Not connected to live hospital systems and not clinically validated.
